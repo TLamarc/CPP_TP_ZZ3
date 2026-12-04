@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Wshadow -fsanitize=address,undefined -g -Wl,--dependency-file=CMakeFiles/tp5_histo_hsv.dir/link.d CMakeFiles/tp5_histo_hsv.dir/src/main_histo_hsv.cpp.o -o tp5_histo_hsv

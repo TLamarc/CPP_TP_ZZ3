@@ -1,5 +1,4 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/ex2_mandelbrot.dir/link.d"
   "CMakeFiles/ex2_mandelbrot.dir/ex2_mandelbrot/src/main.cpp.o"
   "CMakeFiles/ex2_mandelbrot.dir/ex2_mandelbrot/src/main.cpp.o.d"
   "ex2_mandelbrot"

@@ -14,12 +14,8 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/local.isima.fr/hachen8/shared/ZZ3/CPP/tp1/tp_1/ex1_complexe/src/polaire.cpp" "CMakeFiles/tp_1.dir/ex1_complexe/src/polaire.cpp.o" "gcc" "CMakeFiles/tp_1.dir/ex1_complexe/src/polaire.cpp.o.d"
   )
 
-# Targets to which this target links which contain Fortran sources.
-set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
-  )
-
-# Targets to which this target links which contain Fortran sources.
-set(CMAKE_Fortran_TARGET_FORWARD_LINKED_INFO_FILES
+# Targets to which this target links.
+set(CMAKE_TARGET_LINKED_INFO_FILES
   )
 
 # Fortran module output directory.

@@ -115,12 +115,8 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/local.isima.fr/hachen8/shared/ZZ3/CPP/tp1/tp_1/dependencies/catch2-src/src/catch2/reporters/catch_reporter_xml.cpp" "/home/local.isima.fr/hachen8/shared/ZZ3/CPP/tp1/tp_1/dependencies/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_xml.cpp.o" "gcc" "/home/local.isima.fr/hachen8/shared/ZZ3/CPP/tp1/tp_1/dependencies/catch2-build/src/CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_xml.cpp.o.d"
   )
 
-# Targets to which this target links which contain Fortran sources.
-set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
-  )
-
-# Targets to which this target links which contain Fortran sources.
-set(CMAKE_Fortran_TARGET_FORWARD_LINKED_INFO_FILES
+# Targets to which this target links.
+set(CMAKE_TARGET_LINKED_INFO_FILES
   )
 
 # Fortran module output directory.

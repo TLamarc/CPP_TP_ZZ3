@@ -9,15 +9,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/local.isima.fr/hachen8/shared/ZZ3/CPP/tp1/tp_1/ex2_mandelbrot/src/main.cpp" "CMakeFiles/ex2_mandelbrot.dir/ex2_mandelbrot/src/main.cpp.o" "gcc" "CMakeFiles/ex2_mandelbrot.dir/ex2_mandelbrot/src/main.cpp.o.d"
-  "" "ex2_mandelbrot" "gcc" "CMakeFiles/ex2_mandelbrot.dir/link.d"
   )
 
-# Targets to which this target links which contain Fortran sources.
-set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
-  )
-
-# Targets to which this target links which contain Fortran sources.
-set(CMAKE_Fortran_TARGET_FORWARD_LINKED_INFO_FILES
+# Targets to which this target links.
+set(CMAKE_TARGET_LINKED_INFO_FILES
   )
 
 # Fortran module output directory.

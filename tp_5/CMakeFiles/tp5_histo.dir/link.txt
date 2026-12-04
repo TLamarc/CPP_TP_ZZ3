@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Wshadow -fsanitize=address,undefined -g -Wl,--dependency-file=CMakeFiles/tp5_histo.dir/link.d CMakeFiles/tp5_histo.dir/src/main_histo.cpp.o -o tp5_histo

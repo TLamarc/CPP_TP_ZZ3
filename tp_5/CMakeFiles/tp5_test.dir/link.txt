@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Wshadow -fsanitize=address,undefined -g -Wl,--dependency-file=CMakeFiles/tp5_test.dir/link.d CMakeFiles/tp5_test.dir/test/tp5_test.cpp.o -o tp5_test  dependencies/catch2-build/src/libCatch2Maind.a dependencies/catch2-build/src/libCatch2d.a

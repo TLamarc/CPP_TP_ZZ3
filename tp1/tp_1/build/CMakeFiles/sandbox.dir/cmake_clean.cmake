@@ -1,5 +1,4 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/sandbox.dir/link.d"
   "CMakeFiles/sandbox.dir/sandbox/main.cpp.o"
   "CMakeFiles/sandbox.dir/sandbox/main.cpp.o.d"
   "sandbox"

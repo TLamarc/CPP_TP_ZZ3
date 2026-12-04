@@ -1,0 +1,5 @@
+build/
+.cache/
+dependencies/*
+!dependencies/CImg
+*.bmp
